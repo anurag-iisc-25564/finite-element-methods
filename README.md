@@ -16,10 +16,10 @@ This repo is for people who want to **use** FEniCSx, and also for those who want
 |---|---|
 | [`01-cad/`](01-cad/README.md) | CAD notes, geometry files, and design results |
 | [`02-gmsh/`](02-gmsh/README.md) | Gmsh notes, meshing methods for CAD designs |
-| [`03-fenicsx/`](03-fenicsx/README.md) | FEniCSx integration and methodology |
-| [`04-handcoded-fem/`](04-handcoded-fem/README.md) | Pure Python/NumPy FEM implementations |
+| [`03-handcoded-fem/`](03-handcoded-fem/README.md) | Pure Python/NumPy FEM implementations |
+| [`04-fenicsx/`](04-fenicsx/README.md) | FEniCSx integration and methodology |
 | [`05-projects/`](05-projects/README.md) | In-depth personal projects |
-| [`06-notes/`](06-notes/README.md) | Obsidian vault with day-to-day learning notes |                                              |
+| [`06-notes/`](06-notes/README.md) | Combined cheat sheets for day to day working |                                              |
 
 Each folder has its own `README.md` explaining its contents and the order to read them in.
 

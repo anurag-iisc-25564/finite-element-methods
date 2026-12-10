@@ -13,9 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
+                "file": "01-cad/README.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
               "title": "README"
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "63056750b4226e69",
@@ -190,20 +190,20 @@
   },
   "active": "29cb0e7ee561524e",
   "lastOpenFiles": [
+    "02-gmsh/README.md",
+    "03-handcoded-fem/README.md",
+    "04-fenicsx/README.md",
+    "05-projects/README.md",
     "06-notes/README.md",
     "README.md",
-    "05-projects/README.md",
-    "04-handcoded-fem/README.md",
-    "03-fenicsx/README.md",
-    "02-gmsh/README.md",
     "01-cad/README.md",
     "01-cad.md",
     "test.ipynb",
     "environment.yml",
     "06-notes",
     "05-projects",
-    "04-handcoded-fem",
-    "03-fenicsx",
+    "03-handcoded-fem",
+    "04-fenicsx",
     "02-gmsh",
     "01-cad",
     "Dropped Text.txt"
