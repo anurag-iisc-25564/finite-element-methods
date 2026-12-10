@@ -58,7 +58,7 @@ FEniCSx hides a lot behind a few lines of UFL. The `04-handcoded-fem/` codes mak
 ## Environment
 
 - OS: Ubuntu
-- Python 3.x
+- Python 3.14.4
 - FEniCSx / DOLFINx: 0.11.0
 - Gmsh: 4.15.2
 
