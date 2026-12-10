@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7a44e2ed32a07714",
+        "id": "219fd967a54bf1ed",
         "type": "tabs",
         "children": [
           {
-            "id": "a53dbbe40870bf69",
+            "id": "29cb0e7ee561524e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -188,15 +188,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "a53dbbe40870bf69",
+  "active": "29cb0e7ee561524e",
   "lastOpenFiles": [
+    "06-notes/README.md",
+    "README.md",
+    "05-projects/README.md",
+    "04-handcoded-fem/README.md",
+    "03-fenicsx/README.md",
+    "02-gmsh/README.md",
+    "01-cad/README.md",
+    "01-cad.md",
+    "test.ipynb",
+    "environment.yml",
     "06-notes",
     "05-projects",
     "04-handcoded-fem",
     "03-fenicsx",
     "02-gmsh",
     "01-cad",
-    "README.md",
     "Dropped Text.txt"
   ]
 }

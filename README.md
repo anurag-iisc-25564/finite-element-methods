@@ -14,12 +14,12 @@ This repo is for people who want to **use** FEniCSx, and also for those who want
 
 | Folder | What's inside |
 |---|---|
-| [`01-cad/`](01-cad/) | CAD notes, geometry files, and design results |
-| [`02-gmsh/`](02-gmsh/) | Gmsh notes, meshing methods for CAD designs, physical groups, mesh refinement |
-| [`03-fenicsx/`](03-fenicsx/) | FEniCSx integration and methodology: importing Gmsh meshes, weak forms, BCs, solvers, output |
-| [`04-handcoded-fem/`](04-handcoded-fem/) | Pure Python/NumPy FEM implementations to understand what FEniCSx is doing internally |
-| [`05-projects/`](05-projects/) | In-depth personal projects that use the full pipeline |
-| [`notes/`](notes/) | Obsidian vault with day-to-day learning notes |
+| [`01-cad/`](01-cad/README.md) | CAD notes, geometry files, and design results |
+| [`02-gmsh/`](02-gmsh/README.md) | Gmsh notes, meshing methods for CAD designs |
+| [`03-fenicsx/`](03-fenicsx/README.md) | FEniCSx integration and methodology |
+| [`04-handcoded-fem/`](04-handcoded-fem/README.md) | Pure Python/NumPy FEM implementations |
+| [`05-projects/`](05-projects/README.md) | In-depth personal projects |
+| [`06-notes/`](06-notes/README.md) | Obsidian vault with day-to-day learning notes |                                              |
 
 Each folder has its own `README.md` explaining its contents and the order to read them in.
 
@@ -59,14 +59,18 @@ FEniCSx hides a lot behind a few lines of UFL. The `04-handcoded-fem/` codes mak
 
 - OS: Ubuntu
 - Python 3.x
-- FEniCSx / DOLFINx: `vX.Y`
-- Gmsh: `vX.Y`
+- FEniCSx / DOLFINx: 0.11.0
+- Gmsh: 4.15.2
+
+All dependencies are listed in [`environment.yml`](environment.yml).
 
 ```bash
-# example with conda
+git clone https://github.com/anurag-iisc-25564/finite-elements-methods.git
+cd finite-elements-methods
 conda env create -f environment.yml
 conda activate fenicsx
 ```
+
 
 ---
 

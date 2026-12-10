@@ -1,0 +1,17 @@
+name: fenicsx
+channels:
+  - conda-forge
+dependencies:
+  - python-gmsh
+  - matplotlib
+  - python=3.12
+  - fenics-dolfinx
+  - jupyter
+  - mpich
+  - pyvista
+  - gmsh
+  - ipykernel
+  - scipy
+  - pip:
+	- sympy==1.14.0
+	- mpmath==1.3.0
