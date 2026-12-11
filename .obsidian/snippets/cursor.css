@@ -1,0 +1,6 @@
+.cm-editor .cm-cursor {
+  border-left: 2px solid var(--text-accent) !important;
+}
+.cm-editor .cm-content {
+  caret-color: var(--text-accent) !important;
+}
