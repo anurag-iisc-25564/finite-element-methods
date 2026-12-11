@@ -1,4 +1,4 @@
-t## Getting started 
+## Getting started 
 
 ![[FreeCAD Window.png]]
 
