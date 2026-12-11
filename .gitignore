@@ -1,0 +1,5 @@
+# all the immages
+*.png
+
+# obsidian 
+.obsidian

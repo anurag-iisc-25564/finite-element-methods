@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "219fd967a54bf1ed",
+        "id": "153aea61310f4e2a",
         "type": "tabs",
         "children": [
           {
-            "id": "29cb0e7ee561524e",
+            "id": "afebcb40c897b27f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-cad/README.md",
-                "mode": "preview",
-                "source": true
+                "file": "01-cad/Theory/Chapter 01 Intro to FreeCAD Software.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Chapter 01 Intro to FreeCAD Software"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "01-cad/Theory/Chapter 01 Intro to FreeCAD Software.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "01-cad/Theory/Chapter 01 Intro to FreeCAD Software.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -174,8 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,15 +187,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "29cb0e7ee561524e",
+  "active": "afebcb40c897b27f",
   "lastOpenFiles": [
+    "Pasted image 20261210205343.png",
+    "Pasted image 20261210204856.png",
+    "01-cad/Theory/Chapter 01 Intro to FreeCAD Software.md",
+    "Pasted image 20261210204412.png",
+    "Pasted image 20261210203901.png",
+    "Pasted image 20261210203309.png",
+    "Pasted image 20261210202856.png",
+    "Pasted image 20261210202050.png",
+    "Pasted image 20261210202036.png",
+    "Pasted image 20261210201809.png",
+    "Pasted image 20261210201648.png",
+    "FreeCAD Window.png",
+    "01-cad/README.md",
+    "01-cad/Theory",
+    "Untitled",
+    "01-cad/Untitled.md",
     "02-gmsh/README.md",
     "03-handcoded-fem/README.md",
     "04-fenicsx/README.md",
     "05-projects/README.md",
     "06-notes/README.md",
     "README.md",
-    "01-cad/README.md",
     "01-cad.md",
     "test.ipynb",
     "environment.yml",
@@ -205,7 +219,6 @@
     "03-handcoded-fem",
     "04-fenicsx",
     "02-gmsh",
-    "01-cad",
-    "Dropped Text.txt"
+    "01-cad"
   ]
 }
